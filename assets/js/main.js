@@ -31,19 +31,3 @@ document.querySelector(".modal-close")?.addEventListener("click", () => {
 
 document.querySelector("#year").textContent = new Date().getFullYear();
 
-const emailAddress = "associationnedecrochepas@gmail.com";
-document.querySelectorAll("[data-form]").forEach((form) => {
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    if (!form.reportValidity()) return;
-    const formName = form.dataset.form;
-    const data = new FormData(form);
-    const lines = [`Objet : ${formName}`];
-    data.forEach((value, key) => {
-      if (key !== "Consentement") lines.push(`${key} : ${value}`);
-    });
-    const subject = encodeURIComponent(formName);
-    const body = encodeURIComponent(lines.join("\n"));
-    window.location.href = `mailto:${emailAddress}?subject=${subject}&body=${body}`;
-  });
-});
