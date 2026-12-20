@@ -25,6 +25,7 @@ a { color: inherit; }
 .brand-mark { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50% 50% 50% 12%; background: var(--orange); color: var(--navy-dark); font-weight: 900; transform: rotate(-4deg); }
 .brand strong { display: block; font-size: 17px; }
 .brand small { display: block; color: var(--muted); margin-top: 4px; font-size: 11px; }
+.brand-logo { display: block; width: 190px; height: 78px; object-fit: contain; object-position: left center; }
 .main-nav { display: flex; align-items: center; gap: 24px; }
 .main-nav a { font-size: 14px; font-weight: 700; text-decoration: none; }
 .main-nav a:hover { color: var(--orange); }
@@ -126,6 +127,7 @@ h3 { line-height: 1.25; }
 .site-footer { background: var(--navy-dark); color: #d7e2ea; padding-top: 50px; }
 .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; padding-bottom: 40px; }
 .footer-brand { color: var(--white); }.footer-brand small { color: #b9cad7; }.footer-grid strong { display: block; color: var(--white); margin-bottom: 8px; }.footer-grid p { margin: 0; font-size: 13px; }.footer-grid a { display: block; color: #d7e2ea; font-size: 13px; margin: 5px 0; }
+.footer-logo { display: block; width: 230px; max-width: 100%; height: 150px; object-fit: contain; object-position: left center; border-radius: 10px; background: #fff; }
 .footer-bottom { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.12); padding: 18px 0; font-size: 12px; }
 .legal-modal { max-width: 760px; width: calc(100% - 32px); max-height: 85vh; border: 0; border-radius: var(--radius); padding: 48px; color: var(--ink); box-shadow: var(--shadow); }
 .legal-modal::backdrop { background: rgba(11,36,66,.72); }
@@ -142,6 +144,7 @@ h3 { line-height: 1.25; }
 }
 @media (max-width: 600px) {
   .container { width: min(100% - 28px, 1120px); }.nav-wrap { height: 70px; }.brand small { display: none; }
+  .brand-logo { width: 150px; height: 64px; }
   .hero h1 { font-size: 46px; }.hero-lead { font-size: 16px; }.hero-art { height: 300px; transform: scale(.88); transform-origin: center bottom; }.person-three { left: 210px; }
   .impact-grid { grid-template-columns: 1fr 1fr; }.impact-grid div { min-height: 100px; padding: 12px; }.impact-grid strong { font-size: 17px; }.impact-grid span { font-size: 11px; }
   .section { padding: 70px 0; }.two-col, .team-note { gap: 30px; }.team-note { grid-template-columns: 1fr; }
