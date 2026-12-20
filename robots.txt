@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://decrochepas.github.io/decroche-pas-site/sitemap.xml
