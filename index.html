@@ -217,7 +217,9 @@
           </address>
         </div>
         <form class="contact-form" data-form="Message de contact">
-          <label>Nom<input name="Nom" autocomplete="name" required></label>
+          <input type="hidden" name="_subject" value="Nouveau message de contact - Décroche Pas !">
+<input type="text" name="_honey" style="display:none">
+<input type="hidden" name="_template" value="table"><label>Nom<input name="Nom" autocomplete="name" required></label>
           <label>E-mail<input name="E-mail" type="email" autocomplete="email" required></label>
           <label>Sujet<input name="Sujet" required></label>
           <label>Message<textarea name="Message" rows="5" required></textarea></label>
